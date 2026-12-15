@@ -1,9 +1,7 @@
 package ecommerce;
-
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-
 public class Ecommerce {
 
     private final Map<String, User> users = new HashMap<>();
@@ -15,14 +13,12 @@ public class Ecommerce {
     private User loggedInUser;
     private Product cartItem;
     private Payment lastPayment;
-
     public boolean register(String email, String password) {
         if (email == null || !email.contains("@") || password == null || password.length() < 6) {
             return false;
         }
         return users.putIfAbsent(email, new User(email, password)) == null;
     }
-
     public boolean login(String email, String password) {
         User user = users.get(email);
         if (user != null && password != null && password.equals(user.getPassword())) {
@@ -31,7 +27,6 @@ public class Ecommerce {
         }
         return false;
     }
-
     public List<String> getProducts() {
         return products.stream().map(Product::getName).toList();
     }
