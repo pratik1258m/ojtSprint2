@@ -14,7 +14,10 @@ A minimal, clean **Java + Maven + TestNG + Manual Testing** project covering cor
 ```text
 ecommerce/
 ├── src/main/java/ecommerce/
-│   └── Ecommerce.java                               # Core in-memory E-Commerce modules
+│   ├── Ecommerce.java                               # Core E-Commerce logic using OOP POJOs
+│   ├── Payment.java                                 # Payment POJO
+│   ├── Product.java                                 # Product POJO
+│   └── User.java                                    # User POJO
 ├── src/main/resources/
 ├── src/test/java/ecommerce/
 │   └── EcommerceTest.java                           # TestNG suite (@BeforeMethod, @Test, @AfterMethod)
